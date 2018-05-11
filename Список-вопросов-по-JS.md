@@ -67,3 +67,5 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
     https://jsbin.com/puxabuh/edit?js
 
 3. Что вернёт **[1,2,3].map(parseInt)**? Как можно исправить?
+
+    https://jsbin.com/tamibo/edit?js,console
