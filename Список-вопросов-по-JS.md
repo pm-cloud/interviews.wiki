@@ -61,6 +61,6 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 	   }, 0); 
 	 }
 	```
-[https://jsbin.com/puxabuh/edit?js](Ссылка)
+https://jsbin.com/puxabuh/edit?js
 
 3. Что вернёт **[1,2,3].map(parseInt)**? Как можно исправить?
