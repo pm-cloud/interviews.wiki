@@ -33,9 +33,9 @@
 https://ru.wikipedia.org/wiki/Чистота_функции
 * что такое частичное применение? https://ru.wikipedia.org/wiki/Частичное_применение
 * что такое иммутабельные данные? Зачем они могут быть нужны?
-* что такое функциональные линзы? http://blog.csssr.ru/2016/07/08/lenses/
+* что такое функциональные линзы?
 * что такое функционая композиция?
-[http://prgssr.ru/development/kompoziciya-funkcij.html#heading-section-2]
+http://prgssr.ru/development/kompoziciya-funkcij.html#heading-section-2
 
 2. Как работают функции setTimeout, setInterval? Что такое event loop?
 https://www.youtube.com/watch?v=8aGhZQkoFbQ
