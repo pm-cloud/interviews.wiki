@@ -54,7 +54,7 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 ### Задачи
 1. Дано **[1, 2, 3, 4, 5]**.  Посчитать сумму нечётных чисел.
 
-https://jsbin.com/jewuzum/edit?js,console
+    https://jsbin.com/jewuzum/edit?js,console
 
 2. Что выведет? почему? как можно исправить не убирая setTimeout?(пару способов, укажите на недостатки решения при использовании синтаксиса ES6).
 	```javascript
@@ -64,6 +64,6 @@ https://jsbin.com/jewuzum/edit?js,console
 	   }, 0); 
 	 }
 	```
-https://jsbin.com/puxabuh/edit?js
+    https://jsbin.com/puxabuh/edit?js
 
 3. Что вернёт **[1,2,3].map(parseInt)**? Как можно исправить?
