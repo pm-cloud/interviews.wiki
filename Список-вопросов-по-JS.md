@@ -55,7 +55,7 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
     https://jsbin.com/jewuzum/edit?js,console
 
-2. Что выведет? почему? как можно исправить не убирая setTimeout?(пару способов, укажите на недостатки решения при использовании синтаксиса ES6).
+2. Что выведет? почему? как можно исправить не убирая setTimeout?
 	```javascript
 	for (var i = 0; i < 10; i++) { 
 	   setTimeout(function () { 
