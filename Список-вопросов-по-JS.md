@@ -109,7 +109,6 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 	const input = [1, 1, 1, 2, 2, 2, 2];
 	const output = 1;
 
-
 	// example 3
 	const input = [1, 1, 1, 2, 2, 2, 2, 3];
 	const output = 3;
