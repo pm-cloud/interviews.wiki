@@ -69,10 +69,10 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 	```
     https://jsbin.com/puxabuh/edit?js
 
-3. Что вернёт следующая функция? Как можно исправить?
-        ```javascript
-	[1,2,3].map(parseInt)
-	```
+3. Что вернёт следующий код? Как можно исправить?
+    ```javascript
+    ['1', '2', '3'].map(parseInt)
+    ```
 
     https://jsbin.com/tamibo/edit?js,console
 
