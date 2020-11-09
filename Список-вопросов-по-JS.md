@@ -72,3 +72,23 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 3. Что вернёт **[1,2,3].map(parseInt)**? Как можно исправить?
 
     https://jsbin.com/tamibo/edit?js,console
+
+4. Напишите функцию которая ограничивает время выполнения промиса некоторым таймаутом. Если таймаут истёк кидаем exception.
+    ```typescript (только для примера)
+    function withTimeout<T>(timeout: number, promiseFn: () => Promise<T>): Promise<T> {
+
+    }
+
+    // use
+    const fetch = () => {
+   		return new Promise(resolve => {
+   			setTimeout(() => {
+   				resolve('fetched');
+   			}, 1000);
+   		})
+    }
+
+    withTimeout(500, fetch);
+		.then(...)
+		.catch(...) //ловим fail если запрос упал или истёк timeout
+   ```
