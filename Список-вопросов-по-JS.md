@@ -98,3 +98,23 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
    ```
 
    https://jsbin.com/fuqeqaruze/1/edit?js,output
+
+5. Дано список чисел. Требуется найти число которое реже всего встречается.
+	```typescript
+	// example 1
+	const input = [2, 3, 3];
+	const output = 2;
+
+	// example 2
+	const input = [1, 1, 1, 2, 2, 2, 2];
+	const output = 1;
+
+
+	// example 3
+	const input = [1, 1, 1, 2, 2, 2, 2, 3];
+	const output = 3;
+
+	// example 4
+	const input = [1, 1, 1, 2, 2, 2, 2, 3, 3, 4];
+	const output = 4;
+	```
