@@ -88,7 +88,9 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
    		})
     }
 
-    withTimeout(500, fetch);
+    withTimeout(500, fetch)
 		.then(...)
 		.catch(...) //ловим fail если запрос упал или истёк timeout
    ```
+
+   https://jsbin.com/fuqeqaruze/1/edit?js,output
