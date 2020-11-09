@@ -99,7 +99,7 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
    https://jsbin.com/fuqeqaruze/1/edit?js,output
 
-5. Дано список чисел. Требуется найти число которое реже всего встречается.
+5. Дан список неуникальных чисел. Требуется найти число которое реже всего встречается.
 	```typescript
 	// example 1
 	const input = [2, 3, 3];
