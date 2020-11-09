@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
     https://jsbin.com/jewuzum/edit?js,console
 
 2. Что выведет? почему? как можно исправить не убирая setTimeout?
-	```javascript
+        ```javascript
 	for (var i = 0; i < 10; i++) { 
 	   setTimeout(function () { 
 	       console.log(i); 
@@ -69,7 +69,10 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 	```
     https://jsbin.com/puxabuh/edit?js
 
-3. Что вернёт **[1,2,3].map(parseInt)**? Как можно исправить?
+3. Что вернёт следующая функция? Как можно исправить?
+        ```javascript
+	[1,2,3].map(parseInt)
+	```
 
     https://jsbin.com/tamibo/edit?js,console
 
