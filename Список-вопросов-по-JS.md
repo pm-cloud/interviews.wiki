@@ -73,8 +73,8 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
     https://jsbin.com/tamibo/edit?js,console
 
-4. Напишите функцию которая ограничивает время выполнения промиса некоторым таймаутом. Если таймаут истёк кидаем exception.
-    ```typescript (только для примера)
+4. Напишите функцию которая ограничивает время выполнения промиса некоторым таймаутом. Если таймаут истёк кидаем exception(сигнатура функции помечена типами только для примера)
+    ```typescript
     function withTimeout<T>(timeout: number, promiseFn: () => Promise<T>): Promise<T> {
 
     }
