@@ -60,13 +60,14 @@ https://www.youtube.com/watch?v=8aGhZQkoFbQ
     https://jsbin.com/jewuzum/edit?js,console
 
 2. Что выведет? почему? как можно исправить не убирая setTimeout?
-        ```javascript
-	for (var i = 0; i < 10; i++) { 
-	   setTimeout(function () { 
-	       console.log(i); 
-	   }, 0); 
-	 }
-	```
+    ```javascript
+    for (var i = 0; i < 10; i++) { 
+        setTimeout(function () { 
+            console.log(i); 
+        }, 0); 
+    }
+    ```
+    
     https://jsbin.com/puxabuh/edit?js
 
 3. Что вернёт следующий код? Как можно исправить?
